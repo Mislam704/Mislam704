@@ -1,16 +1,14 @@
-## Hi there 👋
+# Mislam704
 
-<!--
-**Mislam704/Mislam704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I created [Link Tidy](https://github.com/Mislam704/link-tidy), an offline URL cleaner and UTM campaign-link builder.
 
-Here are some ideas to get you started:
+## Link Tidy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Link Tidy is a single-file HTML utility that:
+
+- Removes familiar tracking parameters and common click IDs
+- Builds UTM campaign links
+- Preserves other query parameters and URL fragments
+- Runs entirely in the browser
+- Uses no dependencies, network calls, storage, accounts, or analytics
+- Includes a Node.js test script covering URL cleaning and campaign tags
